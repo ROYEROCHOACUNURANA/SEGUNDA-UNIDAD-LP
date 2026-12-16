@@ -1,0 +1,12 @@
+prueba[0][0][0] = 1
+prueba[0][0][1] = 2
+prueba[0][1][0] = 3
+prueba[0][1][1] = 4
+prueba[0][2][0] = 5
+prueba[0][2][1] = 6
+prueba[1][0][0] = 7
+prueba[1][0][1] = 8
+prueba[1][1][0] = 9
+prueba[1][1][1] = 10
+prueba[1][2][0] = 11
+prueba[1][2][1] = 12

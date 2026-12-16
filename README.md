@@ -4,6 +4,8 @@ Universidad Nacional del Altiplano de Puno
 
 Los números siguen el orden del cuaderno. Para ver el código, abre el título de cada ejercicio. Cada archivo se compila por separado.
 
+[Guía de repaso por temas](Repaso.md) · 34 ejercicios. Los ejemplos 33 y 34 están al inicio del cuaderno y usan valores fijos.
+
 ## Vectores
 
 - [01. Vectores de cuatro elementos](Vectores/01_vectores_de_cuatro_elementos.cpp)
@@ -19,12 +21,16 @@ Los números siguen el orden del cuaderno. Para ver el código, abre el título 
 
 ## Matrices
 
+- [33. Arreglo tridimensional](Matrices/33_matriz_3d.cpp)
+
 - [07. Matriz de dos por dos](Matrices/07_matriz_de_dos_por_dos.cpp)
 - [08. Diagonales de una matriz](Matrices/08_diagonales_de_una_matriz.cpp)
 - [29. Suma por filas](Matrices/29_suma_por_filas.cpp)
 - [30. Determinante de orden dos](Matrices/30_determinante_de_orden_dos.cpp)
 
 ## Funciones
+
+- [34. Sumar dos números](Funciones/34_sumar.cpp)
 
 - [09. Funciones en C++](Funciones/09_funciones_en_c++.cpp)
 - [10. Potencia por multiplicación](Funciones/10_potencia_por_multiplicacion.cpp)
